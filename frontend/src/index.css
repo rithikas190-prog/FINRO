@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #060a09;
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(15, 25, 22, 0.86), rgba(8, 13, 11, 0.92));
+  border: 1px solid rgba(16, 185, 129, 0.16);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.75);
+}
+
+.glass-panel-gold {
+  background: linear-gradient(145deg, rgba(17, 26, 23, 0.9), rgba(10, 14, 13, 0.95));
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 14px 44px -14px rgba(212, 175, 55, 0.12);
+}
+
+.emerald-grid-bg {
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(16, 185, 129, 0.08), transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(212, 175, 55, 0.06), transparent 45%),
+    linear-gradient(to right, rgba(16, 185, 129, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 185, 129, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060a09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a2e28;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
